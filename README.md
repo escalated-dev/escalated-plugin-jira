@@ -64,4 +64,4 @@ This plugin links Escalated tickets to Jira issues, can create an issue for ever
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
